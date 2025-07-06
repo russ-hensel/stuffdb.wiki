@@ -70,7 +70,7 @@ creating unique words like uniqueword1 can give you a unique link.
 
 There is more to this search, but again this is just an overview.
 
-## Code in a Note -- Snippes ++
+## Code in a Note = Snippets ++
 
 Python Code snippets:
 
