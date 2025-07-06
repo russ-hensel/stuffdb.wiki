@@ -1,3 +1,6 @@
+Very rough first draft -- missing markup 
+
+
 <details>
 <summary>Table of Contents</summary>
 
@@ -11,42 +14,46 @@
 ## Introduction
 
 
-I have written a system that might be titled Note Based Knowledge Base as it constitutes
+I have written a system that might be titled "Knowledge Base of Notes" as it constitutes
 
     A database of notes
     A search engine for finding a note of interest.
     Added features that i will describe in a bit
 
-A note is mostly unstructured text entered in a built in simple text editor.
-The note ( called Detail ) is one tab of a tabbed document in a multi document
-style application.
-Each note should be given some sort of title, because that is nice, and
-it is a mainstay for the search.
+The user interface is that of a Multi Document Interface, each document with
+a set of tabs or tab-pages.
 
-Search ( from a Search tab ) is based on criteria about the note, often but not limited to the
+A note is mostly unstructured text entered in a built-in basic text editor.
+The note ( in a tab called "Detail" ) is one tab of a tabbed document.
+Each note should be given some sort of title, because that is nice, and
+because it is a mainstay for the search.
+
+Search for notes ( from a "Search" tab ) is based on criteria about the note, often but not limited to the
 key words for the note.  ( the key words are derived from the note, but as of now
 principally all the words in the title )
 
-You enter your key words for the search and get a list of all the notes ( in a List Tab ) that:
+You enter your key words for the search and get a list of all the notes ( in a "List" Tab ) that:
 
-        have all the key words ( ignoring capitalization, much punctuation, and simple plurals )
+* have all the key words ( ignoring capitalization, much punctuation, and simple plurals ) 
 
 Clicking on one of the search results displays the corresponding Note, in the same text
 editor where you can view/edit the note.
 
-A list of the notes you have visited since opening the note window in in another (History)
+A list of the notes you have visited since opening the note window in in another ( "History" )
 tab.
 
-Access on my, albeit quite powerful, laptop is single digit seconds for un optimized databases
-of tens of thousands of records.
+Access on my, albeit quite powerful, laptop is single digit seconds for un-optimized databases
+of tens of thousands of notes/records.
 
 There are some powerful variations on the db and searching that I will skip in this overview.
 
-What about hyperlinked between topics I hear you ask:
+## Hyperlinking
 
-I have implemented hyperlinked in what I believe is a fairly unique way.  A link is to a search
+What about hyperlinking between topics I hear you ask:
+
+I have implemented hyperlinked in what I believe is a fairly unique way.  A link is to a search,
 not a specific note.  What you do is embed a search in the text as follows: ( here 3 different
-searches in one text note:
+searches in one text note ):
 
 >>search system overview
 >>search system detail
@@ -64,6 +71,7 @@ creating unique words like uniqueword1 can give you a unique link.
 
 There is more to this search, but again this is just an overview.
 
+## Code in a Note
 
 Python Code snippets:
 
@@ -114,7 +122,7 @@ Or maybe shell out ( like a double click ) on a file name:
 
 
 Or maybe you want to launch Spyder in a conda environment:
-
+<pre>
 >>bash ----- launch  Spyder in python 3.13
 
 source /home/russ/anaconda3/etc/profile.d/conda.sh
@@ -124,7 +132,7 @@ spyder
 
 conda deactivate
 >>end
-
+</pre>
 
 There are more embedded commands = hypercommands = still looking for a name.
 
@@ -142,17 +150,13 @@ no_formatting here
 </pre>
 more_text 
 
-## Buttons at the Top
-* list
-    * sub 1
-    * sub 2
-    * Get Super -- 
-    * Obj Help -- 
+
  
  
-  
 ## Screenshot
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
 
+------------ 
+<img src="https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
 
