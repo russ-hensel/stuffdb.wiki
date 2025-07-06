@@ -13,12 +13,11 @@ Very rough first draft -- missing markup
 
 ## Introduction
 
-
 I have written a system that might be titled "Knowledge Base of Notes" as it constitutes
 
-    A database of notes
-    A search engine for finding a note of interest.
-    Added features that i will describe in a bit
+* A database of notes 
+* A search engine for finding a note of interest  
+* Added features that i will describe in a bit 
 
 The user interface is that of a Multi Document Interface, each document with
 a set of tabs or tab-pages.
@@ -71,14 +70,14 @@ creating unique words like uniqueword1 can give you a unique link.
 
 There is more to this search, but again this is just an overview.
 
-## Code in a Note
+## Code in a Note -- Snippes ++
 
 Python Code snippets:
 
 A note system like this might be a good place to keep code snippets.  This system
 can do that BUT can also execute them.  The part of the note that does this looks
 can be run again by pressing the Go >> button:
-
+<pre>
 >>Py keys, values, and items functions
 a_dict    = { "key_0": "value_0",
                   "key_1": "value_1",
@@ -91,6 +90,7 @@ print( f"values function { a_dict.values( ) = }" )
 print( f"items function { a_dict.items( ) = }" )
 
 >>end
+</pre>
 --------------------- would give ---------------
 
 keys, values, and items functions
@@ -100,26 +100,28 @@ values function  a_dict.values( ) = dict_values(['value_0', 'value_1', 'value_2'
 items function  a_dict.items( ) = dict_items([('key_0', 'value_0'), ('key_1', 'value_1'), ('key_2', 'value_2'), ('key_3', 'value_3')])
 
 But wait suppose you would rather have a Bash snippet
-
+<pre>
 >>Bash  -------- list *.py files-------
 ls *.py
 cd ~
 ls *.sh
-
+</pre>
 
 This may be more than you want, you just want to go to a url
-
+<pre>
 The Real Python Podcast – Real Python
 >>url   https://realpython.com/podcasts/rpp/
-
+</pre>
+<pre>
 Or maybe shell out ( like a double click ) on a file name:
-
+</pre>
+<pre>
 >>shell  ~/Hands On Qt For Python Developers preview (342)/Hands On Qt For Python Developers preview - Unknown.pdf
 
 >>shell  ~/sqlalchemy.pdf
 
 >>shell   ~/dsc01410.jpg
-
+</pre>
 
 Or maybe you want to launch Spyder in a conda environment:
 <pre>
@@ -134,25 +136,9 @@ conda deactivate
 >>end
 </pre>
 
-There are more embedded commands = hypercommands = still looking for a name.
+There are more embedded commands = hyper-commands = still looking for a name.
+  <!-- This text is hidden and won't appear in the rendered wiki -->
 
-
-
-The .......
-
-an image would be nice. <!-- This text is hidden and won't appear in the rendered wiki -->
-
- 
-
-Because the code for an exercise is largely tucked away under self we often localize some of the code with things like
-<pre>
-no_formatting here 
-</pre>
-more_text 
-
-
- 
- 
 ## Screenshot
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
