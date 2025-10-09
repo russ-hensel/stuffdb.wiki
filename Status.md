@@ -13,3 +13,6 @@ Cosmetics still need a lot of work.
 Logging is still hyper active but this is normally not
 noticeable.
 
+I have not yet made a sample db, you will need one to run the system
+Contact me and I will make one.
+
