@@ -33,6 +33,13 @@ to get help about notes.
 
 * Open a Notes Document ( Open -> Notes - 1 ) ( the - 1 refers to your #1 Note Document, even if out of sight Open -> Note - 1 will open the same Document, likewise for Notes - 2, for more information see Notes with the Criteria key words = opening documents in stuffdb  )
 
+* The most often used criteria and just like Google and are based on key words.  Start with these, there are details which we will skip for now and other criteria that are often useful.
+
+* Many Notes Documents ( and other documents with multi line text edits ) support a sort of Hyper Text that links a Note to another note.  These links are not direct one link to one Note, but instead a based on a search, the Document Window can search for a new Document Item. Lets go how this works:
+  * a line begins with >>Search followed by some key words, ex: >>Search Where is the StuffDB source code 
+  * put your cursor on the line ( anywhere )
+  * Press the >> Go ... button at the bottom of the window
+  * The words after >>Search will be entered on the criteria tab and you will have the focus of the document moved to the List Tab.  The Detail tab still is unchanged, but will change to a new item if you click on it in the List Tab. ( pending changes to the Detail Tab will be saved )
 
 
 
