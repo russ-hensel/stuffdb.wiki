@@ -31,9 +31,11 @@ Most of the Help Documentation of the system is in various Note document so we s
 how to open and navigate the notes.  Lets walk through an example, we will use the notes documents
 to get help about notes.
 
-* Open a Notes Document ( Open -> Notes - 1 ) ( the - 1 refers to your #1 Note Document, even if out of sight Open -> Note - 1 will open the same Document, likewise for Notes - 2, for more information see Notes with the Criteria key words = opening documents in stuffdb  )
+* Open a Notes Document ( Open -> Notes - 1 ) ( the - 1 refers to your #1 Note Document, even if out of sight Open -> Note - 1 will open the same Document, likewise for Notes - 2, ( for more information on this see Notes with the Criteria key words = opening documents in stuffdb  )
 
 * The most often used criteria and just like Google and are based on key words.  Start with these, there are details which we will skip for now and other criteria that are often useful.
+
+* Use the key words: My First Notes Document ( this should give you a list with one item, click on it )
 
 * Many Notes Documents ( and other documents with multi line text edits ) support a sort of Hyper Text that links a Note to another note.  These links are not direct one link to one Note, but instead a based on a search, the Document Window can search for a new Document Item. Lets go how this works:
   * a line begins with >>Search followed by some key words, ex: >>Search Where is the StuffDB source code 
