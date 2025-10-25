@@ -16,3 +16,5 @@ noticeable.
 I have not yet made a sample db, you will need one to run the system
 Contact me and I will make one.
 
+Version is available in stuffdb.py and in the about box.
+
