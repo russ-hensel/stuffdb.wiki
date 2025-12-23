@@ -24,10 +24,21 @@ Search is set up so that the system ignores some things about your key words:
 
 Lets start with some searches that I know work because some results are in the system as shipped.
 
+Enter the key word "criteria" ( if you already have data in the criteria tab, clear it with the clear button ).  Then press Go -> ( if you press enter in the key word field it is equivalent to pressing go ).  This will switch you to the list tab. This is a list of the notes that match the key word(s) you entered.  There may be several, the one I would like you to focus on has the title "CriteriaTab".  
+
+<screen shot>
 
 
+Click on the row in the list with the title "CriteriaTab".  This will shift you to the "Detail Tab" where you will find a note about using the criteria tab with a bit more detail than here.
 
+So two points here:
 
+*You can find notes with the key word system.
+*A lot of the documentation about the system is in the system.
+
+The wiki will have mostly the documentation you need to use the system to find more documentation ( bootstrapping )
+
+Lets search for a second example topic, which I know exists because I put it in.
 
 
 
