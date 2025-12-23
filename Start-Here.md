@@ -38,7 +38,17 @@ So two points here:
 
 The wiki will have mostly the documentation you need to use the system to find more documentation ( bootstrapping )
 
-Lets search for a second example topic, which I know exists because I put it in.
+Lets search for a second example topic, which I know exists because I put it in, use some or all of the words: second example topic.
+
+I will assume that you found it.
+
+
+
+Next lets have you enter your first note of your own:
+
+
+
+Next lets learn how to search from inside a note itself
 
 
 
