@@ -9,3 +9,5 @@ This is for two reasons:
 
 for my first several users I will help then get the app up and running, so far it has taken new users about half an hour.
 
+See [[Install]]
+
