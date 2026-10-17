@@ -29,6 +29,8 @@ Enter the key words "**criteria tab**" ( if you already have data in the criteri
 
 Click on the row in the list with the title "**Notes CriteriaTab**".  This will shift you to the "Detail Tab" where you will find a note about using the criteria tab with a bit more detail than here.
 
+<img src="https://github.com/russ-hensel/stuffdb/blob/main/misc/stuffdb_notes_detail_tab.png" width="50%"  > 
+
 So two points here:
 
 *You can find notes with the key word system.
