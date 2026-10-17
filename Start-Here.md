@@ -65,9 +65,12 @@ Lines in the text that start with >> are intended to be commands to the system t
    >>Search note criteria tab
 </pre>
 
-will do a search of the notes for the key words note criteria tab.  Click somewhere on the line then press >>Go...
+will do a search of the notes for the key words note criteria tab.  Click somewhere on the line then press >>Go... You will go to the list tab
+for the criteria with the key words "note criteria tab", click on the tab to check if you wish.
 
+The search command is so useful that I normally leave a few at the top of the text and automatically enter them for new topics.  I normally put in some searches for topics that are or might be closely related to the topic on view.  You can change this behaviour if you do not like it.
 
+At this point you should be ready to read the documentation starting from the Note "**StuffDB Application Master Level0 Documentation**" which you should be able to find without much trouble.
 
 
 
