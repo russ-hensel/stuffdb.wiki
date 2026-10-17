@@ -31,24 +31,39 @@ Click on the row in the list with the title "**Notes CriteriaTab**".  This will 
 
 <img src="https://github.com/russ-hensel/stuffdb/blob/main/misc/stuffdb_notes_detail_tab.png" width="50%"  > 
 
-So two points here:
+Take awry from this:
 
 *You can find notes with the key word system.
-*A lot of the documentation about the system is in the system.
+*A the documentation about the system is in the system, except for a little in this wiki.
 
-The wiki will have mostly the documentation you need to use the system to find more documentation ( bootstrapping )
+The wiki will have mostly be limited to documentation you need to get the system running and then use the system to find more documentation ( we are bootstrapping )
 
-Lets search for a second example topic, which I know exists because I put it in, use some or all of the words: second example topic.
+Lets search for a second example topic, which I know exists because I put it in, use some or all of the words: a example topic.
 
 I will assume that you found it.
 
 
 
 Next lets have you enter your first note of your own:
+*From a Detail Tab 
+  * Press Add on the top toolbar
+  * Enter a title, have at least one uncommon word that should be fairly unique
+  * Put in text for the note
+  * Press Save on the top toolbar
 
-
+*Go to the Criteria Tab
+  * enter one or more of the words in the new notes title
+  * press >>Go...
+  * the system will go to the list tab which should list your new note.
+  * click on the title and should see your note.
 
 Next lets learn how to search from inside a note itself
+
+
+
+
+
+
 
 
 
