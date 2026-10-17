@@ -1,8 +1,8 @@
 Good question:
 
-It is on my computer but will soon be in a database included in this repo and readable using this Application the StuffDB
-
+Most documentation is in the application itself. Use the database: **example_stuffdb.db** it is in ./data  We will update this as we go along.  Keep your data in a different database 
+ 
 Contact me if it is not present for you.
 
-stuffdb_doc.db will be the name.
+example_stuffdb.db is the current be the name.
 
