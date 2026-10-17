@@ -4,7 +4,7 @@ I will try to give you enough information so you can get around just a bit in th
 The part of the system we will look at is called Notes.  Notes are basically fairly simple, they are bits of text that you can
 read and write at will.  The trick with notes is being able to find the note you want quickly and easily.  
 
-For that purpose the system for notes here has a couple of additions.
+For that purpose the system for notes here has a couple of features.
 
 Each note has additional information, here we will focus on just two, a "**title**" and "**key words**".  When you enter a note you
 should always give the note a title, the title is how you search for notes.
@@ -33,8 +33,8 @@ Click on the row in the list with the title "**Notes CriteriaTab**".  This will 
 
 Take awry from this:
 
-*You can find notes with the key word system.
-*A the documentation about the system is in the system, except for a little in this wiki.
+* You can find notes with the key word system.
+* A the documentation about the system is in the system, except for a little in this wiki.
 
 The wiki will have mostly be limited to documentation you need to get the system running and then use the system to find more documentation ( we are bootstrapping )
 
