@@ -1,4 +1,4 @@
-for this page we will assume that you have gotten through the install phase and your system is now running.
+This page assumes that you have gotten through the install phase and your system is now running.
 I will try to give you enough information so you can get around just a bit in the system.
 
 The part of the system we will look at is called Notes.  Notes are basically fairly simple, they are bits of text that you can
@@ -6,11 +6,10 @@ read and write at will.  The trick with notes is being able to find the note you
 
 For that purpose the system for notes here has a couple of additions.
 
-Each note has additional information, here we will focus on just two, a title and "key words".  When you enter a note you
-should always give it a title, the title is how you search for notes.
+Each note has additional information, here we will focus on just two, a "**title**" and "**key words**".  When you enter a note you
+should always give the note a title, the title is how you search for notes.
 
 A notes window should open automatically when the system starts.  This window is divided into tabs, somewhat like a web browser, but here each tab has a different purpose.  Lets work through from left to right
-
 
 <<screen shot>>
 
