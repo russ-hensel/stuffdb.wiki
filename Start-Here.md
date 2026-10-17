@@ -59,6 +59,13 @@ Next lets have you enter your first note of your own:
 
 Next lets learn how to search from inside a note itself
 
+Lines in the text that start with >> are intended to be commands to the system to do something.  One of the most common is the search command.  For example:
+
+<pre>
+   >>Search note criteria tab
+</pre>
+
+will do a search of the notes for the key words note criteria tab.  Click somewhere on the line then press >>Go...
 
 
 
