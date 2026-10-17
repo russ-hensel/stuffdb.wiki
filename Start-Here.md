@@ -9,11 +9,11 @@ For that purpose the system for notes here has a couple of additions.
 Each note has additional information, here we will focus on just two, a "**title**" and "**key words**".  When you enter a note you
 should always give the note a title, the title is how you search for notes.
 
-A notes window should open automatically when the system starts.  This window is divided into tabs, somewhat like a web browser, but here each tab has a different purpose.  Lets work through from left to right
+A notes window should open automatically when the system starts.  This window is divided into tabs, somewhat like a web browser, but here each tab has a different purpose.  Lets work through the tabs from left to right
 
-<<screen shot>>
+<img src="https://github.com/russ-hensel/stuffdb/blob/main/misc/stuffdb_notes.png" width="50%"  >
 
-The first tab is criteria, short for search criteria.  For now we will focus only on the "Key Words".  Key Words are similar to the search words used in a Search Engine like Google.  If you enter some words here when you press the Go -> button the system will search for notes that have the key words you have entered.  The key words come from the title ( and other parts of the notes ) but not the main body or text of the notes ( this is in part to reduce the number of irrelevant hits in the search results ).  We will try an example in just a bit, but first, please just a bit more explanation.
+The first tab is **Criteria**, short for search criteria.  For now we will focus only on the "Key Words".  Key Words are similar to the search words used in a search engine like Google.  If you enter some words here when you press the >>Go... button the system will search for notes that have the key words you have entered.  The key words come from the title ( and other parts of the notes ) but not the main body or text of the notes ( this is in part to reduce the number of irrelevant hits in the search results ).  We will try an example in just a bit, but first, please just a bit more explanation.
 
 Search is set up so that the system ignores some things about your key words: 
 
@@ -23,12 +23,11 @@ Search is set up so that the system ignores some things about your key words:
 
 Lets start with some searches that I know work because some results are in the system as shipped.
 
-Enter the key word "criteria" ( if you already have data in the criteria tab, clear it with the clear button ).  Then press Go -> ( if you press enter in the key word field it is equivalent to pressing go ).  This will switch you to the list tab. This is a list of the notes that match the key word(s) you entered.  There may be several, the one I would like you to focus on has the title "CriteriaTab".  
+Enter the key words "**criteria tab**" ( if you already have data in the criteria tab, clear it with the clear button ).  Then press >>Go... ( if you press enter in the key word field it is equivalent to pressing go ).  This will switch you to the list tab. This is a list of the notes that match the key word(s) you entered.  There may be several, the one I would like you to focus on has the title "**Notes CriteriaTab**".  
 
-<screen shot>
+<img src="https://github.com/russ-hensel/stuffdb/blob/main/misc/stuffdb_notes_list.png" width="50%"  > 
 
-
-Click on the row in the list with the title "CriteriaTab".  This will shift you to the "Detail Tab" where you will find a note about using the criteria tab with a bit more detail than here.
+Click on the row in the list with the title "**Notes CriteriaTab**".  This will shift you to the "Detail Tab" where you will find a note about using the criteria tab with a bit more detail than here.
 
 So two points here:
 
