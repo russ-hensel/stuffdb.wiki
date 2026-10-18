@@ -17,9 +17,9 @@ The first tab is **Criteria**, short for search criteria.  For now we will focus
 
 Search is set up so that the system ignores some things about your key words: 
 
-*order of the words
-*all caps or all lower, and some other capitalization features
-*simple plurals formed with an "s"
+* order of the words
+* all caps or all lower, and some other capitalization features
+* simple plurals formed with an "s"
 
 Lets start with some searches that I know work because some results are in the system as shipped.
 
