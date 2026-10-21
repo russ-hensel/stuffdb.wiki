@@ -1,6 +1,10 @@
-It might be nice to have a wiki and host some info here.
+ 
 
-* [[Target Audience ]] 
+You might want to start in the Wiki here
+* [[Getting Started an Outline]] 
+
+Other pages in no particular Order 
+* [[Target Audience]] 
 * [[See Also]] 
 * [[Start Here]] 
 * [[Quick Introduction]] 
