@@ -29,7 +29,7 @@ because it is a mainstay for the search.
 
 Search for notes ( from a "Search" tab ) is based on criteria about the note, often but not limited to the
 key words for the note.  ( the key words are derived from the note, but as of now
-principally all the words in the title )
+principally all the words in the title and then some more )
 
 You enter your key words for the search and get a list of all the notes ( in a "List" Tab ) that:
 
@@ -41,7 +41,7 @@ editor where you can view/edit the note.
 A list of the notes you have visited since opening the note window in in another ( "History" )
 tab.
 
-Access on my, albeit quite powerful, laptop is single digit seconds for un-optimized databases
+Access on my, albeit quite powerful, laptop is sub-second for unoptimized databases
 of tens of thousands of notes/records.
 
 There are some powerful variations on the db and searching that I will skip in this overview.
@@ -59,14 +59,14 @@ searches in one text note ):
 >>search uniqueword1
 
 
-You place your cursor somewhere on a search line and press the Go >> key ( soon to be on the context menu as well )
+You place your cursor somewhere on a search line and press the Go >> key ( or on the context menu )
 and the document window does a key word search on what words follow >>search
 
 There are some advantages to this type of hyperlinking over one that links to a specific item
 
-one link can link to many results
-links can adapt to note that were not in the system at the time of note creation
-creating unique words like uniqueword1 can give you a unique link.
+* one link can link to many results
+* links can adapt to note that were not in the system at the time of note creation
+* creating unique words like uniqueword1 can give you a unique link. ( one of several ways )
 
 There is more to this search, but again this is just an overview.
 
@@ -76,7 +76,7 @@ Python Code snippets:
 
 A note system like this might be a good place to keep code snippets.  This system
 can do that BUT can also execute them.  The part of the note that does this looks
-can be run again by pressing the Go >> button:
+like the sample below and can run by pressing the Go >> button:
 <pre>
 >>Py keys, values, and items functions
 a_dict    = { "key_0": "value_0",
@@ -105,6 +105,8 @@ But wait suppose you would rather have a Bash snippet
 ls *.py
 cd ~
 ls *.sh
+
+>>end
 </pre>
 
 This may be more than you want, you just want to go to a url
@@ -140,9 +142,8 @@ There are more embedded commands = hyper-commands = still looking for a name.
   <!-- This text is hidden and won't appear in the rendered wiki -->
 
 ## Screenshot
+This is the result of running >>Go... on a >>Py section of a note.
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )
-![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
-
------------- 
-<img src="https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
-
+Open in a new tab/window for a full size view.
+<img src="https://github.com/russ-hensel/stuffdb/blob/main/misc/go_py.png" width="50%"  >
+ 
