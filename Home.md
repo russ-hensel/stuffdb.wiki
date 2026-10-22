@@ -9,3 +9,5 @@ Other pages in no particular Order:
 * [[Document Navigation]]
 * [[Install]] 
 * [[Status]] 
+* [[Update Process]] 
+* [[Schema Updates]] 
