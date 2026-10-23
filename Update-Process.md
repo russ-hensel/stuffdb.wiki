@@ -32,14 +32,5 @@ The new system should run now.
 This process may change in the future if the database schema changes
 See:
 
-        Schema Updates · russ-hensel/stuffdb Wiki
-        >>Url   https://github.com/russ-hensel/stuffdb/wiki/Schema-Updates
-
-
-
-
-
-
-
 
 * [[Schema Updates]]
