@@ -7,10 +7,8 @@
 
 When updating you want to hold on to a few parts of the old installation:
 
-    Your database
-            
-
-    And any modes from the parameters.py file that you have modified.
+* Your database
+* And any modes from the parameters.py file that you have modified.
 
 Here is a procedure that I think works quite well, it is a subset of your initial install
 
@@ -21,11 +19,9 @@ Here is a procedure that I think works quite well, it is a subset of your initia
         russ-hensel/stuffdb: A desktop gui system using qt to track all sorts of "stuff"
         >>Url   https://github.com/russ-hensel/stuffdb
 
-* Unzip
+* Unzip -- Move to where you had it before.  The app needs to run from a directory named ..../stuffdb  change the name to that if your unzip gives you a different name.
 
-    Move to where you had it before.  The app needs to run from a directory named ..../stuff     do not change that name.
-
-    Copy or move you database across
+* Copy or move you database across
 
     With a file editor move any mode_..... methods you have altered, do not
     move other modes, they may have updates that will break the parmeters
