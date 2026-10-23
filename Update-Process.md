@@ -21,9 +21,9 @@ Here is a procedure that I think works quite well, it is a subset of your initia
 
 * Unzip -- Move to where you had it before.  The app needs to run from a directory named ..../stuffdb  change the name to that if your unzip gives you a different name.
 
-* Copy or move you database across
+* Copy or move you database across put it in the same place relative to /stuffdb as it was before.
 
-    With a file editor move any mode_..... methods you have altered, do not
+* With a file editor move any mode_..... methods you have altered, do not
     move other modes, they may have updates that will break the parmeters
 
     Make sure that choose_mode is calling you prefereed mode.
