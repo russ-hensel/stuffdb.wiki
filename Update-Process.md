@@ -16,15 +16,14 @@ Here is a procedure that I think works quite well, it is a subset of your initia
 
 * Rename the directory where stuff is installed or move it in its entirety to a new location ( this takes almost 0 time if you do it on the same drive )
 
-* Download the zip file from the repo
+* Download the zip file from the repo:
 
         russ-hensel/stuffdb: A desktop gui system using qt to track all sorts of "stuff"
         >>Url   https://github.com/russ-hensel/stuffdb
 
-    Unzip
+* Unzip
 
-    Move to where you had it before.  The app needs to run from a directory named ..../stuff
-    do not change that name.
+    Move to where you had it before.  The app needs to run from a directory named ..../stuff     do not change that name.
 
     Copy or move you database across
 
