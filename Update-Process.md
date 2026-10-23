@@ -23,9 +23,9 @@ Here is a procedure that I think works quite well, it is a subset of your initia
 
 * Copy or move you database across put it in the same place relative to /stuffdb as it was before.
 
-* With a file editor copy any mode_..... methods you have altered in parameters.py, do not move other modes, they may have updates that will break the parameters.py
+* With a file editor copy any mode_..... methods you have altered in parameters.py, do edit/copy/move other modes, they may have updates that will break the parameters.py.  Do not mess with mode_default() unless you want to solve your own problems.
 
-* Editing parmaters.py make sure that choose_mode method is calling you preferred mode.
+* Editing parameters.py make sure that choose_mode method is calling you preferred mode.
 
 The new system should run now.
 
