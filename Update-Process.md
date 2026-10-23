@@ -3,12 +3,12 @@
 
 
 
-Current process, in future may be easier
+ 
 
 When updating you want to hold on to a few parts of the old installation:
 
     Your database
-            >>Search  stuffdb database setup
+            
 
     And any modes from the parameters.py file that you have modified.
 
