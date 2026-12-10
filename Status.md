@@ -5,6 +5,9 @@ Runs on my machines and a few friends.
 * Cosmetics still need a lot of work.
 * Logging is still hyper active but this is normally not
 noticeable.
+* Several new features
+* Some new features require code not in repository, this may involve integration with claude and firefox.  
+* Voice input for note/text fields requires some modules that are not well documented.
 
 A big update makes the system work with qt5 or qt6.  I have done this with qtpy, and it is done but not tested or cleaned up.  Seems ok for at least the notes.  Slowly features are creeping in which may require qt6, I will keep using qtpy but will no longer test for qt5
 
